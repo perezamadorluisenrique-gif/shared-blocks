@@ -14,6 +14,7 @@ import {
   Modal,
   Notice,
   Plugin,
+  PluginSettingTab,
   Setting,
   TFile,
   editorInfoField,
@@ -46,6 +47,7 @@ import {
   wrapAsBlock,
 } from './src/blocks';
 import { t } from './src/i18n.ts';
+import { renderMore } from './src/more-link.ts';
 
 /** Notes scanned per chunk during a full refresh, before yielding. */
 const SCAN_CHUNK_SIZE = 50;
@@ -61,6 +63,14 @@ interface BlockEntry {
   file: TFile;
   name: string;
   body: string;
+}
+
+/** Settings tab: only the "More plugins" block, since this plugin has no options. */
+class MoreSettingTab extends PluginSettingTab {
+  display(): void {
+    this.containerEl.empty();
+    renderMore(this.containerEl, (el) => new Setting(el));
+  }
 }
 
 export default class SharedBlocksPlugin extends Plugin {
@@ -79,6 +89,7 @@ export default class SharedBlocksPlugin extends Plugin {
   private fullScan: Promise<void> | null = null;
 
   onload() {
+    this.addSettingTab(new MoreSettingTab(this.app, this));
     // No vault-wide scan here on purpose. Blocks are read the first time a
     // reference asks for one, so opening Obsidian costs nothing regardless
     // of how big the vault is.
