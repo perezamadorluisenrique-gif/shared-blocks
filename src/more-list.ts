@@ -7,5 +7,5 @@ export const PICKS: readonly MorePick[] = [
 	{ id: "update-radar", name: "Update Radar", desc: "Background check for plugin updates." },
 ];
 
-/** The "Pro and templates" row of the settings block, or null for none. */
-export const PRO_PAGE: string | null = null;
+/** The page of the last row of the settings block (Pro page or shop), or null for none. */
+export const PRO_PAGE: string | null = 'https://plugins.bolsterfy.com/obsidian-plugins?ref=more-shared-blocks';

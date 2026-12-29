@@ -1,9 +1,9 @@
 {
   "id": "shared-blocks",
   "name": "Shared Blocks",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "minAppVersion": "1.3.5",
-  "description": "Reuse one block of text in many notes. Edit the block in its source note and every reference re-renders live. Everything stays in your vault, with no network access.",
+  "description": "Write a paragraph once, such as your contact details or a disclaimer, and use it in as many notes as you like. Edit it once and every note shows the new text. It can hold blanks, such as a name, filled in differently in each note.",
   "author": "Siulved54",
   "authorUrl": "https://github.com/perezamadorluisenrique-gif",
   "isDesktopOnly": false

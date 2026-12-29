@@ -4,6 +4,10 @@ The release workflow uses the section named after the version being released
 as the release description, so every version needs one. `npm version <x.y.z>`
 renames the `Unreleased` heading below to that version.
 
+## 0.6.2
+
+- Settings: a last row in the list of other plugins opens my shop. This plugin stays free and has no paid version.
+
 ## 0.6.1
 
 - Settings: a short "More plugins" row lists other free plugins by the same author.
